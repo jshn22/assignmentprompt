@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrandName - Professional Website</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Font Import (Inter is a great modern choice) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. NAVBAR SECTION (Sticky and Responsive) -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand Logo/Name -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-gray-900 tracking-wider">
+                        **BrandName**
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation Links -->
+                <div class="hidden md:flex md:space-x-6 lg:space-x-8">
+                    <a href="#" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 text-sm font-medium rounded-lg">Home</a>
+                    <a href="#services" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 text-sm font-medium rounded-lg">Services</a>
+                    <a href="#contact" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 text-sm font-medium rounded-lg">Contact</a>
+                    <a href="#" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 text-sm font-medium rounded-lg">About</a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500 transition duration-150 ease-in-out" aria-controls="mobile-menu" aria-expanded="false">
+                        <!-- Icon when menu is closed (Hamburger) -->
+                        <svg class="block h-6 w-6" id="open-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <!-- Icon when menu is open (Close) -->
+                        <svg class="hidden h-6 w-6" id="close-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Initially Hidden) -->
+        <div class="md:hidden hidden transition duration-300 ease-in-out" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 border-t border-gray-100">
+                <a href="#" class="text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 block px-3 py-2 rounded-md text-base font-medium transition duration-300">Home</a>
+                <a href="#services" class="text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 block px-3 py-2 rounded-md text-base font-medium transition duration-300">Services</a>
+                <a href="#contact" class="text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 block px-3 py-2 rounded-md text-base font-medium transition duration-300">Contact</a>
+                <a href="#" class="text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 block px-3 py-2 rounded-md text-base font-medium transition duration-300">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="bg-gray-50 py-16 sm:py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Grid Container for Desktop Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+                <!-- Left Column: Text Content -->
+                <div class="lg:order-1 order-2 text-center lg:text-left">
+                    <!-- Large Headline -->
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 leading-tight">
+                        <span class="block">Unlock Your Digital</span>
+                        <span class="block text-indigo-600">Potential Today.</span>
+                    </h1>
+
+                    <!-- Supporting Subtext -->
+                    <p class="mt-4 text-lg text-gray-600 sm:mt-6 sm:text-xl max-w-xl mx-auto lg:mx-0">
+                        We deliver expert frontend development and clean UI/UX design that converts visitors into customers. Let's build something exceptional.
+                    </p>
+
+                    <!-- Primary CTA Button -->
+                    <div class="mt-8 flex justify-center lg:justify-start">
+                        <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-xl text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300 transform hover:scale-[1.02]">
+                            Start a Project Now
+                            <!-- Feather Icon: Arrow Right -->
+                            <svg class="ml-3 h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Image -->
+                <div class="lg:order-2 order-1 flex justify-center lg:justify-end">
+                    <div class="w-full max-w-md lg:max-w-none">
+                        <div class="aspect-w-16 aspect-h-9 sm:aspect-h-10 md:aspect-h-9 lg:aspect-h-11 xl:aspect-h-10 rounded-xl overflow-hidden shadow-2xl">
+                            <!-- Example Image Placeholder (for visualization) -->
+                            <img class="object-cover w-full h-full" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80" alt="Code development and UI design concept" loading="eager">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. SERVICES SECTION -->
+    <section id="services" class="py-16 sm:py-24 lg:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-base font-semibold text-indigo-600 tracking-wide uppercase">Our Expertise</h2>
+            <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl lg:text-5xl">
+                Solutions Designed for Your Success
+            </p>
+            <p class="mt-6 max-w-2xl mx-auto text-xl text-gray-500">
+                We combine cutting-edge technology with creative design to deliver impactful digital experiences that drive growth.
+            </p>
+
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service Card 1: Frontend Development -->
+                <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-8 transform hover:scale-[1.02] transition duration-300 ease-in-out group text-left">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 text-indigo-600">
+                        <!-- Code Icon -->
+                        <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 4l-4 4 4 4" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-6 text-xl font-semibold text-gray-900 group-hover:text-indigo-600 transition duration-300">Frontend Development</h3>
+                    <p class="mt-4 text-base text-gray-500 leading-relaxed">
+                        Crafting highly responsive and intuitive user interfaces with the latest web technologies for optimal performance.
+                    </p>
+                </div>
+
+                <!-- Service Card 2: UI/UX Design -->
+                <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-8 transform hover:scale-[1.02] transition duration-300 ease-in-out group text-left">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 text-indigo-600">
+                        <!-- Design Icon -->
+                        <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3 .895-3 2 1.343 2 3 2m0-8c1.11 0 2.08.402 2.592 1L12 21l-2.592-1C9.92 8.402 10.89 8 12 8z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-6 text-xl font-semibold text-gray-900 group-hover:text-indigo-600 transition duration-300">UI/UX Design</h3>
+                    <p class="mt-4 text-base text-gray-500 leading-relaxed">
+                        Creating beautiful, user-centric designs that are not only visually appealing but also highly functional and accessible.
+                    </p>
+                </div>
+
+                <!-- Service Card 3: Performance Optimization -->
+                <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-8 transform hover:scale-[1.02] transition duration-300 ease-in-out group text-left">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 text-indigo-600">
+                        <!-- Speedometer/Optimization Icon -->
+                        <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.5 10.5V6.75A.75.75 0 0114.25 6v-.75a.75.75 0 011.5 0v.75c0 .414.336.75.75.75h.75a.75.75 0 010 1.5h-.75V12c0 .414.336.75.75.75h.75a.75.75 0 010 1.5h-.75v.75a.75.75 0 01-1.5 0v-.75c0-.414-.336-.75-.75-.75h-.75a.75.75 0 010-1.5h.75z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8.25V4.5A2.25 2.25 0 015.25 2.25h13.5A2.25 2.25 0 0121 4.5v3.75m-18 0h18M3 8.25c0 1.144.333 2.24.966 3.149M21 8.25c-.633.909-.966 2.005-.966 3.149M3 8.25V19.5a2.25 2.25 0 002.25 2.25h13.5A2.25 2.25 0 0021 19.5V8.25m-18 0h18M3 8.25v11.25m18 0V8.25m-18 0c0-1.144-.333-2.24-.966-3.149M21 8.25c.633-.909.966-2.005.966-3.149" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-6 text-xl font-semibold text-gray-900 group-hover:text-indigo-600 transition duration-300">Performance Optimization</h3>
+                    <p class="mt-4 text-base text-gray-500 leading-relaxed">
+                        Enhancing website speed and efficiency to ensure faster load times and an exceptional user experience across all devices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CONTACT SECTION -->
+    <section id="contact" class="py-16 sm:py-24 lg:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Two Column Container for Desktop Layout -->
+            <div class="lg:flex lg:space-x-12">
+
+                <!-- Left Side: Heading, Info & Description -->
+                <div class="lg:w-5/12 mb-12 lg:mb-0">
+                    <h2 class="text-base font-semibold text-indigo-600 tracking-wide uppercase">Get in Touch</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        Ready to Start Your Project?
+                    </p>
+                    <p class="mt-4 text-lg text-gray-600">
+                        We're excited to hear about your ideas. Fill out the form or reach out directly using the details below, and let's build something amazing together.
+                    </p>
+
+                    <!-- Contact Info List -->
+                    <div class="mt-8 space-y-4">
+                        <div class="flex items-start">
+                            <!-- Feather Icon: Mail -->
+                            <svg class="flex-shrink-0 h-6 w-6 text-indigo-500 mt-1" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.8 4.8a2 2 0 002.4 0L21 8m-18 8l5-3.1m13 3.1l-5-3.1" />
+                            </svg>
+                            <div class="ml-3">
+                                <h4 class="text-lg font-medium text-gray-900">Email Us</h4>
+                                <p class="text-gray-600">hello@brandname.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <!-- Feather Icon: Phone -->
+                            <svg class="flex-shrink-0 h-6 w-6 text-indigo-500 mt-1" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.5l1.5 4.5L9.5 10a2 2 0 01-1.3 1.9l-2.6 1.7a10.027 10.027 0 006.8 6.8l1.7-2.6a2 2 0 011.9-1.3l2.5-.9 4.5 1.5V19a2 2 0 01-2 2H5a2 2 0 01-2-2v-14z" />
+                            </svg>
+                            <div class="ml-3">
+                                <h4 class="text-lg font-medium text-gray-900">Call Us</h4>
+                                <p class="text-gray-600">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Contact Form -->
+                <div class="lg:w-7/12 bg-white p-8 rounded-xl shadow-2xl">
+                    <form action="#" method="POST" class="space-y-6">
+
+                        <!-- Full Name -->
+                        <div>
+                            <label for="full-name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                            <div class="mt-1">
+                                <input type="text" name="full-name" id="full-name" autocomplete="name"
+                                    class="block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-3 border"
+                                    placeholder="John Doe" required minlength="2">
+                            </div>
+                            <!-- Error Hint -->
+                            <p class="text-sm text-red-600 mt-1 hidden form-error">Name must be at least 2 characters long.</p>
+                        </div>
+
+                        <!-- Email Address -->
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                            <div class="mt-1">
+                                <input type="email" name="email" id="email" autocomplete="email"
+                                    class="block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-3 border"
+                                    placeholder="you@example.com" required>
+                            </div>
+                            <!-- Error Hint -->
+                            <p class="text-sm text-red-600 mt-1 hidden form-error">Please enter a valid email address.</p>
+                        </div>
+
+                        <!-- Phone Number -->
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number (Optional)</label>
+                            <div class="mt-1">
+                                <input type="tel" name="phone" id="phone" autocomplete="tel"
+                                    class="block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-3 border"
+                                    placeholder="(555) 123-4567">
+                            </div>
+                        </div>
+
+                        <!-- Message (Textarea) -->
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                            <div class="mt-1">
+                                <textarea id="message" name="message" rows="4"
+                                    class="block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-3 border"
+                                    placeholder="How can we help you?" required minlength="10"></textarea>
+                            </div>
+                            <!-- Error Hint -->
+                            <p class="text-sm text-red-600 mt-1 hidden form-error">Message must be at least 10 characters long.</p>
+                        </div>
+
+                        <!-- Primary Submit Button -->
+                        <div>
+                            <button type="submit"
+                                class="w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-lg text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300 transform hover:scale-[1.01] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                                Send Message
+                                <!-- Feather Icon: Send (using general arrow right icon for simplicity) -->
+                                <svg class="ml-2 h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FOOTER SECTION -->
+    <footer class="bg-gray-900 pt-16 pb-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Main Footer Content (Quick Links & Social) -->
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 border-b border-gray-700 pb-12">
+
+                <!-- Brand / Mission Statement -->
+                <div class="col-span-2 md:col-span-4 lg:col-span-2">
+                    <h3 class="text-2xl font-bold text-indigo-400 tracking-wider">
+                        BrandName
+                    </h3>
+                    <p class="mt-4 text-gray-400 text-sm max-w-sm">
+                        Building the next generation of beautiful, high-performance web experiences. Design, develop, and deploy with confidence.
+                    </p>
+                </div>
+
+                <!-- Quick Links: Company -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Home</a></li>
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">About Us</a></li>
+                        <li><a href="#services" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Services</a></li>
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Careers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links: Resources -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Resources</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Blog</a></li>
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Case Studies</a></li>
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Support</a></li>
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Social Media Icons -->
+                <div class="col-span-2 md:col-span-1 lg:col-span-1">
+                    <h4 class="text-lg font-semibold text-white mb-4">Contact</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#contact" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Contact Form</a></li>
+                        <li><a href="#" class="text-sm text-gray-400 hover:text-indigo-400 transition duration-300">Get a Quote</a></li>
+                    </ul>
+                    
+                    <!-- Social Media Icons -->
+                    <div class="flex space-x-4 mt-6">
+                        <!-- LinkedIn -->
+                        <a href="#" class="text-gray-400 hover:text-indigo-400 transition duration-300">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.553-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.77 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <!-- Twitter -->
+                        <a href="#" class="text-gray-400 hover:text-indigo-400 transition duration-300">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M22.247 5.676c-.663.294-1.378.492-2.13.582.764-.457 1.34-1.182 1.618-2.035-.716.425-1.503.733-2.336.897-.678-.722-1.643-1.175-2.71-1.175-2.058 0-3.73 1.673-3.73 3.73 0 .29.034.57.103.839-3.1-1.55-5.845-4.127-7.684-7.854-.32.55-.499 1.192-.499 1.87 0 1.29.658 2.43 1.658 3.097-.61-.018-1.183-.187-1.682-.465v.047c0 1.81 1.287 3.31 2.99 3.65-.314.085-.646.13-.988.13-.243 0-.482-.023-.715-.067.475 1.48 1.85 2.56 3.483 2.59-1.282 1-2.9 1.6-4.64 1.6-.302 0-.598-.018-.888-.052 1.656 1.06 3.626 1.678 5.738 1.678 6.884 0 10.643-5.7 10.643-10.643 0-.162-.004-.323-.01-.484.733-.53 1.368-1.2 1.877-1.965z"/>
+                            </svg>
+                        </a>
+                        <!-- GitHub -->
+                        <a href="#" class="text-gray-400 hover:text-indigo-400 transition duration-300">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.864 8.164 6.837 9.49.5.09.682-.217.682-.483 0-.237-.008-.868-.013-1.7zM12 18.5c-3.314 0-6-2.686-6-6s2.686-6 6-6 6 2.686 6 6-2.686 6-6 6zM15 9.75a.75.75 0 00-.75-.75h-2.5a.75.75 0 00-.75.75v3.5a.75.75 0 001.5 0v-2.75h1.75a.75.75 0 00.75-.75v-.25z" clip-rule="evenodd"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Bar -->
+            <div class="mt-8 pt-4 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm text-gray-500 order-2 md:order-1 mt-4 md:mt-0">
+                    &copy; <span id="current-year"></span> BrandName. All rights reserved.
+                </p>
+                
+                <div class="flex space-x-4 order-1 md:order-2">
+                     <a href="#" class="text-sm text-gray-500 hover:text-indigo-400 transition duration-300">Terms</a>
+                     <a href="#" class="text-sm text-gray-500 hover:text-indigo-400 transition duration-300">Sitemap</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Footer Year -->
+    <script>
+        // 1. Mobile Menu Toggle Logic
+        const button = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        const openIcon = document.getElementById('open-icon');
+        const closeIcon = document.getElementById('close-icon');
+
+        button.addEventListener('click', () => {
+            const isHidden = menu.classList.toggle('hidden');
+            
+            if (isHidden) {
+                openIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+                button.setAttribute('aria-expanded', 'false');
+            } else {
+                openIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+                button.setAttribute('aria-expanded', 'true');
+            }
+        });
+
+        // 2. Dynamically set the current year in the footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
